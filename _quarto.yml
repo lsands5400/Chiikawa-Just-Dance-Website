@@ -7,7 +7,16 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
+      - href: abstract.qmd
+        text: Abstract
+      - href: documentation.qmd
+        text: Documentation
+      - href: hardware_overview.qmd
+        text: Hardware Overview
+      - href: results.qmd
+        text: Results
 
 format:
   html:
@@ -16,6 +25,3 @@ format:
       - brand
     css: styles.css
     toc: true
-
-
-

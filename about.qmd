@@ -1,5 +1,20 @@
 ---
-title: "About"
+title: "About Us"
 ---
 
-About this site
+This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd. 
+
+The creators are Lindsey Sands (HMC '27) and Tiffany Nguyen (HMC '27). 
+
+
+
+![Lindsey Sands](images/headshot.JPG){width=80%} 
+
+Hi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. 
+My humanities concentration is music because I love to play the French horn and take 
+lessons at Pomona. I hope to graduate and find an industry job in either software, 
+firmware, or robotics. You can find more information about me on [LinkedIn](https://www.linkedin.com/in/lindseyarsands/).
+
+![Tiffany Nguyen](images/){width=80%}
+
+Course information and resources can be found on the [E155 Course Website](https://hmc-e155.github.io/).

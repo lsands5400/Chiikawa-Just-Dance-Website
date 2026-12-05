@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Chiikawa Just Dance",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Us",
+    "section": "",
+    "text": "This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd.\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn.\n\n\n\nTiffany Nguyen\n\n\nCourse information and resources can be found on the E155 Course Website."
+  },
+  {
+    "objectID": "about.html#link-to-e155-website-httpshmc-e155.github.io",
+    "href": "about.html#link-to-e155-website-httpshmc-e155.github.io",
+    "title": "About",
+    "section": "[Link to E155 Website] https://hmc-e155.github.io/",
+    "text": "[Link to E155 Website] https://hmc-e155.github.io/\nimage: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
+  },
+  {
+    "objectID": "about.html#figure-2-calculation-for-current-draw-from-seven-segment-display",
+    "href": "about.html#figure-2-calculation-for-current-draw-from-seven-segment-display",
+    "title": "About",
+    "section": "",
+    "text": "image: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
+  },
+  {
+    "objectID": "about.html#lindsey-sands",
+    "href": "about.html#lindsey-sands",
+    "title": "About",
+    "section": "",
+    "text": "image: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400\n    - icon: linkedin\n      text: LinkedIn\n      href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
+  }
+]
