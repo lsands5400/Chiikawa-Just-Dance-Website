@@ -1,0 +1,18 @@
+---
+title: "Hardware Overview"
+---
+
+## MCU
+
+### I2C
+
+## FPGA
+
+### RAM
+
+## BNO055 9-axis IMU
+
+## LCD Module
+
+
+## Bill of Materials

@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Chiikawa Just Dance",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Pajama Party"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About Us",
     "section": "",
-    "text": "This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd.\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn.\n\n\n\nTiffany Nguyen\n\n\nCourse information and resources can be found on the E155 Course Website."
+    "text": "This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd."
   },
   {
     "objectID": "about.html#link-to-e155-website-httpshmc-e155.github.io",
@@ -33,5 +33,138 @@
     "title": "About",
     "section": "",
     "text": "image: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400\n    - icon: linkedin\n      text: LinkedIn\n      href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Results",
+    "section": "",
+    "text": "Images\n\n\nVideo"
+  },
+  {
+    "objectID": "hardware_overview.html",
+    "href": "hardware_overview.html",
+    "title": "Hardware Overview",
+    "section": "",
+    "text": "MCU\n\n\nFPGA"
+  },
+  {
+    "objectID": "hardware_overview.html#fpga",
+    "href": "hardware_overview.html#fpga",
+    "title": "Hardware Overview",
+    "section": "FPGA",
+    "text": "FPGA\n\nRAM"
+  },
+  {
+    "objectID": "hardware_overview.html#lcd",
+    "href": "hardware_overview.html#lcd",
+    "title": "Hardware Overview",
+    "section": "LCD",
+    "text": "LCD"
+  },
+  {
+    "objectID": "hardware_overview.html#lcd-module",
+    "href": "hardware_overview.html#lcd-module",
+    "title": "Hardware Overview",
+    "section": "LCD Module",
+    "text": "LCD Module"
+  },
+  {
+    "objectID": "hardware_overview.html#bno055-9-axis-imu",
+    "href": "hardware_overview.html#bno055-9-axis-imu",
+    "title": "Hardware Overview",
+    "section": "BNO055 9-axis IMU",
+    "text": "BNO055 9-axis IMU"
+  },
+  {
+    "objectID": "hardware_overview.html#bill-of-materials",
+    "href": "hardware_overview.html#bill-of-materials",
+    "title": "Hardware Overview",
+    "section": "Bill of Materials",
+    "text": "Bill of Materials"
+  },
+  {
+    "objectID": "documentation.html#schematics",
+    "href": "documentation.html#schematics",
+    "title": "Documentation",
+    "section": "Schematics",
+    "text": "Schematics"
+  },
+  {
+    "objectID": "documentation.html#block",
+    "href": "documentation.html#block",
+    "title": "Documentation",
+    "section": "Block",
+    "text": "Block"
+  },
+  {
+    "objectID": "documentation.html#block-diagrams",
+    "href": "documentation.html#block-diagrams",
+    "title": "Documentation",
+    "section": "Block Diagrams",
+    "text": "Block Diagrams"
+  },
+  {
+    "objectID": "results.html#video",
+    "href": "results.html#video",
+    "title": "Results",
+    "section": "Video",
+    "text": "Video"
+  },
+  {
+    "objectID": "results.html#waveforms",
+    "href": "results.html#waveforms",
+    "title": "Results",
+    "section": "Waveforms",
+    "text": "Waveforms"
+  },
+  {
+    "objectID": "results.html#disucssion",
+    "href": "results.html#disucssion",
+    "title": "Results",
+    "section": "Disucssion",
+    "text": "Disucssion"
+  },
+  {
+    "objectID": "results.html#discussion",
+    "href": "results.html#discussion",
+    "title": "Results",
+    "section": "Discussion",
+    "text": "Discussion"
+  },
+  {
+    "objectID": "about.html#collaborato",
+    "href": "about.html#collaborato",
+    "title": "About Us",
+    "section": "Collaborato",
+    "text": "Collaborato"
+  },
+  {
+    "objectID": "about.html#collaborators",
+    "href": "about.html#collaborators",
+    "title": "About Us",
+    "section": "Collaborators",
+    "text": "Collaborators\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn.\n\n\n\nTiffany Nguyen\n\n\nCourse information and resources can be found on the E155 Course Website."
+  },
+  {
+    "objectID": "about.html#acknowledgements",
+    "href": "about.html#acknowledgements",
+    "title": "About Us",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\n\nXavier\nProf Brake\nProf Spencer\nclassmates\ngrutors (Drake, Sadhvi, Quinn, Julia)\nJacob"
+  },
+  {
+    "objectID": "about.html#references",
+    "href": "about.html#references",
+    "title": "About Us",
+    "section": "References",
+    "text": "References\nNPN transistor datasheet\nCFAH2002A-TMI-JT datasheet\nBNO55 IMU datasheet\nMemory Usage Guide for iCE40 Devices\nSitronix ST7066U datasheet\nE155 Course Website"
+  },
+  {
+    "objectID": "about.html#the-team",
+    "href": "about.html#the-team",
+    "title": "About Us",
+    "section": "The Team",
+    "text": "The Team\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn.\n\n\n\nTiffany Nguyen\n\n\nCourse information and resources can be found on the E155 Course Website."
   }
 ]

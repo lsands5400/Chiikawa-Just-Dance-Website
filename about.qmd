@@ -4,9 +4,8 @@ title: "About Us"
 
 This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd. 
 
+## The Team
 The creators are Lindsey Sands (HMC '27) and Tiffany Nguyen (HMC '27). 
-
-
 
 ![Lindsey Sands](images/headshot.JPG){width=80%} 
 
@@ -18,3 +17,24 @@ firmware, or robotics. You can find more information about me on [LinkedIn](http
 ![Tiffany Nguyen](images/){width=80%}
 
 Course information and resources can be found on the [E155 Course Website](https://hmc-e155.github.io/).
+
+## Acknowledgements
+- Xavier
+- Prof Brake
+- Prof Spencer
+- classmates
+- grutors (Drake, Sadhvi, Quinn, Julia)
+- Jacob
+
+## References
+[NPN transistor datasheet](https://www.onsemi.com/download/data-sheet/pdf/2n3903-d.pdf)
+
+[CFAH2002A-TMI-JT datasheet](https://www.crystalfontz.com/products/document/191/CFAH2002A-TMI-JTDatasheet.pdf?srsltid=AY6E961DAx5qFD4Rwmo6n55wXFxa6dgX-j9_5U-roipiG_90hLpdeNxu)
+
+[BNO55 IMU datasheet](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bno055-ds000.pdf)
+
+[Memory Usage Guide for iCE40 Devices](https://www.workver.com/wv/FPGA/MemoryUsageGuideforiCE40Devices.pdf)
+
+[Sitronix ST7066U datasheet](https://www.crystalfontz.com/controllers/Sitronix/ST7066U/)
+
+[E155 Course Website](https://hmc-e155.github.io/)
