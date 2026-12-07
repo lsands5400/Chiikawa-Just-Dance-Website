@@ -3,4 +3,4 @@ title: "Chiikawa Just Dance"
 
 ---
 
-![](images/dancing.gif)
+![](images/dancing.gif){width=95% fig-align="center"}
