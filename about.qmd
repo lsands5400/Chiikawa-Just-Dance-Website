@@ -14,17 +14,14 @@ My humanities concentration is music because I love to play the French horn and 
 lessons at Pomona. I hope to graduate and find an industry job in either software, 
 firmware, or robotics. You can find more information about me on [LinkedIn](https://www.linkedin.com/in/lindseyarsands/).
 
-![Tiffany Nguyen](images/){width=80%}
+![Tiffany Nguyen](images/tiffany_headshot.jpg){width=80%}
+
+Tiffany Nguyen is an Engineering undergraduate with an Emphasis in Environmental Analysis at Harvey Mudd College. Her main interest lies in robotics for extreme environments (climate and space), but particularly for the navgiation of challenging terrains. For example, she worked on a robotics mobility project for space exploration during Summer 2026 and will be continuing it. She has stronger interests in mechanical and software within robotics, but enjoy the challenge to learn the interactions between different works in robotics. She also have an interest in human-robot interactions (HRI) and was able to work with Harvey Mudd College’s CACTI Lab research lab from Spring 2025 to Fall 2025, which engages in human-centered design (HCD) by working at the intersection of climate, computer science, and disabilities. By pursuing her interests, she hopes to engage in impactful engineering where robotics can support humans in navigating challenges and exploring possibilities.
 
 Course information and resources can be found on the [E155 Course Website](https://hmc-e155.github.io/).
 
 ## Acknowledgements
-- Xavier
-- Prof Brake
-- Prof Spencer
-- classmates
-- grutors (Drake, Sadhvi, Quinn, Julia)
-- Jacob
+The team would like to acknowledge the many people who made this project possible. Huge thanks to Prof Brake, Prof Spencer, Xavier Walter, and Jacob Staimpel for their support. Additional thanks go to the course grutors: Drake, Sadhvi, Quinn, Julia. Finally, thank you to all our classmates and friends who provided moral support in addition to technical support.
 
 ## References
 [NPN transistor datasheet](https://www.onsemi.com/download/data-sheet/pdf/2n3903-d.pdf)
