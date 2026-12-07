@@ -138,7 +138,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#images" id="toc-images" class="nav-link active" data-scroll-target="#images">Images</a></li>
   <li><a href="#video" id="toc-video" class="nav-link" data-scroll-target="#video">Video</a></li>
   <li><a href="#waveforms" id="toc-waveforms" class="nav-link" data-scroll-target="#waveforms">Waveforms</a></li>
-  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a>
+  <ul class="collapse">
+  <li><a href="#specifications" id="toc-specifications" class="nav-link" data-scroll-target="#specifications">Specifications</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -322,8 +325,23 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="discussion" class="level2">
 <h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<section id="specifications" class="level3">
+<h3 class="anchored" data-anchor-id="specifications">Specifications</h3>
+<p><input type="checkbox"> 3-axis accelerometer and 3-axis gyroscope readings are updated at 100 Hz. </p>
+<p><input type="checkbox"> MCU calculates score of movement compared to the baseline data and sends it to the FPGA </p>
+<p><input type="checkbox"> FPGA correctly produces beat intervals for the BPM of the selected song(s) to generate beat timing. </p>
+<p><input type="checkbox"> FPGA correctly produces exactly the number of prompts needed per song to generate dance sequences. </p>
+<p><input type="checkbox"> MCU correctly identifies whether a gesture movement was correctly or incorrectly made. </p>
+<p><input type="checkbox"> MCU keeps track of movement timing to correctly classify “Perfect”, “Good”, and “Miss” outputs for each move. </p>
+<p><input type="checkbox"> Scores are correctly calculated for different test cases. This can include an all-perfect round, a round with only misses, and the in-between cases. </p>
+<p><input type="checkbox"> Combinations are correctly counted throughout the gameplay. This includes the combo counter incrementing on successful movements and resetting on misses. </p>
+<p><input type="checkbox"> Scores should be displayed in realtime, indicating either “Perfect”, “Good”, or “Miss” on the LCD module. </p>
+<p><input type="checkbox"> When the controller is not moving during an ongoing game, the LCD module should display a score of “Miss”. </p>
+<p><input type="checkbox"> Players should be able to select between at least 2 songs/dances to play. Final scores are displayed on the LCD module. </p>
+<p><input type="checkbox"> To verify that communication protocols are working, simulation waveforms are shown. </p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

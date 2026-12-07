@@ -37,3 +37,54 @@ title: "Results"
 :::
 
 ## Discussion
+
+### Specifications
+
+<input type = "checkbox">
+3-axis accelerometer and 3-axis gyroscope readings are updated at 100 Hz.
+</input>
+
+<input type = "checkbox">
+MCU calculates score of movement compared to the baseline data and sends it to the FPGA
+</input>
+
+<input type = "checkbox">
+FPGA correctly produces beat intervals for the BPM of the selected song(s) to generate beat timing.
+</input>
+
+<input type = "checkbox">
+FPGA correctly produces exactly the number of prompts needed per song to generate dance sequences. 
+</input>
+
+<input type = "checkbox">
+MCU correctly identifies whether a gesture movement was correctly or incorrectly made. 
+</input>
+
+<input type = "checkbox">
+MCU keeps track of movement timing to correctly classify “Perfect”, “Good”, and “Miss” outputs for each move.
+</input>
+
+<input type = "checkbox">
+Scores are correctly calculated for different test cases. This can include an all-perfect round, a round with only misses, and the in-between cases.
+</input>
+
+<input type = "checkbox">
+Combinations are correctly counted throughout the gameplay. This includes the combo counter incrementing on successful movements and resetting on misses.
+</input>
+
+<input type = "checkbox">
+Scores should be displayed in realtime, indicating either “Perfect”, “Good”, or “Miss” on the LCD module.
+</input>
+
+<input type = "checkbox">
+When the controller is not moving during an ongoing game, the LCD module should display a score of “Miss”.
+</input>
+
+<input type = "checkbox">
+Players should be able to select between at least 2 songs/dances to play.
+Final scores are displayed on the LCD module. 
+</input>
+
+<input type = "checkbox">
+To verify that communication protocols are working, simulation waveforms are shown. 
+</input>

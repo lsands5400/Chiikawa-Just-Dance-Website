@@ -53,7 +53,7 @@
     "href": "hardware_overview.html#fpga",
     "title": "Hardware Overview",
     "section": "FPGA",
-    "text": "FPGA\n\nRAM"
+    "text": "FPGA\n\nRAM\nThe FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of “Perfect”s performed in a row. So if the previous score input was “Perfect,” and the new score is Perfect, the current combo increases by one.\nMore specifically, the FPGA uses single port RAM, SPRAM, as it is simple to use and fast enough for the purpose of the project.\n\n\nLCD Module"
   },
   {
     "objectID": "hardware_overview.html#lcd",
@@ -66,8 +66,8 @@
     "objectID": "hardware_overview.html#lcd-module",
     "href": "hardware_overview.html#lcd-module",
     "title": "Hardware Overview",
-    "section": "LCD Module",
-    "text": "LCD Module"
+    "section": "### LCD Module",
+    "text": "### LCD Module"
   },
   {
     "objectID": "hardware_overview.html#bno055-9-axis-imu",
@@ -130,7 +130,7 @@
     "href": "results.html#discussion",
     "title": "Results",
     "section": "Discussion",
-    "text": "Discussion"
+    "text": "Discussion\n\nSpecifications\n 3-axis accelerometer and 3-axis gyroscope readings are updated at 100 Hz. \n MCU calculates score of movement compared to the baseline data and sends it to the FPGA \n FPGA correctly produces beat intervals for the BPM of the selected song(s) to generate beat timing. \n FPGA correctly produces exactly the number of prompts needed per song to generate dance sequences. \n MCU correctly identifies whether a gesture movement was correctly or incorrectly made. \n MCU keeps track of movement timing to correctly classify “Perfect”, “Good”, and “Miss” outputs for each move. \n Scores are correctly calculated for different test cases. This can include an all-perfect round, a round with only misses, and the in-between cases. \n Combinations are correctly counted throughout the gameplay. This includes the combo counter incrementing on successful movements and resetting on misses. \n Scores should be displayed in realtime, indicating either “Perfect”, “Good”, or “Miss” on the LCD module. \n When the controller is not moving during an ongoing game, the LCD module should display a score of “Miss”. \n Players should be able to select between at least 2 songs/dances to play. Final scores are displayed on the LCD module. \n To verify that communication protocols are working, simulation waveforms are shown."
   },
   {
     "objectID": "about.html#collaborato",
@@ -187,5 +187,40 @@
     "title": "Documentation",
     "section": "",
     "text": "Overall system block diagram"
+  },
+  {
+    "objectID": "hardware_overview.html#lsm-imu",
+    "href": "hardware_overview.html#lsm-imu",
+    "title": "Hardware Overview",
+    "section": "LSM IMU",
+    "text": "LSM IMU"
+  },
+  {
+    "objectID": "hardware_overview.html#lsmlsm-imu",
+    "href": "hardware_overview.html#lsmlsm-imu",
+    "title": "Hardware Overview",
+    "section": "LSMLSM IMU",
+    "text": "LSMLSM IMU"
+  },
+  {
+    "objectID": "hardware_overview.html#lsm6dsox-imu",
+    "href": "hardware_overview.html#lsm6dsox-imu",
+    "title": "Hardware Overview",
+    "section": "LSM6DSOX IMU",
+    "text": "LSM6DSOX IMU"
+  },
+  {
+    "objectID": "hardware_overview.html#lsm6dsox-6-axis-imu",
+    "href": "hardware_overview.html#lsm6dsox-6-axis-imu",
+    "title": "Hardware Overview",
+    "section": "LSM6DSOX 6-axis IMU",
+    "text": "LSM6DSOX 6-axis IMU"
+  },
+  {
+    "objectID": "hardware_overview.html#fpga-overview",
+    "href": "hardware_overview.html#fpga-overview",
+    "title": "Hardware Overview",
+    "section": "FPGA Overview",
+    "text": "FPGA Overview\nThe FPGA handles combo logic and score calculation, ultimately sending all important information to be displayed on the LCD.\n\nBlock Diagrams\n\n\nRAM\nThe FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of “Perfect”s performed in a row. So if the previous score input was “Perfect,” and the new score is Perfect, the current combo increases by one.\nMore specifically, the FPGA uses single port RAM, SPRAM, as it is simple to use and fast enough for the purpose of the project.\n\n\nLCD Module\nThere were a few important considerations for the LCD connection. Firstly, we opted to use 4-bit mode rather than 8-bit to conserve pins. 8-bit mode did not allow enough extra pins for the necessary signals between the MCU and FPGA, as we ran out of FPGA pins trying to use 8-bit mode. The 4-bit parallel interface is still fast enough for the timing of the project, so we switched to free up more pins.\nSecondly, we implemented Open Collector circuits because FPGA outputs 3.3V signals and the LCD requires 5V signals. The Open Collector circuits use transistors and resistors to redirect the 3.3V signal to a 5V signal.\nFinally, due to the nature of score calculations, there is some necessary conversion between numerical and ASCII values. The decodeScoreLCD module handles the necessary conversion logic to take the calculated scores and combos and turn them into ASCII that will display properly on the LCD.\n\n\nButton Debouncing\nThe start and song select buttons require debouncing, as they need to reliably trigger the state transitions. Debouncing ensures that the song selection process works properly."
   }
 ]
