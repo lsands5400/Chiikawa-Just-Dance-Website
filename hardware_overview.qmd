@@ -16,3 +16,4 @@ title: "Hardware Overview"
 
 
 ## Bill of Materials
+![](images/BOM2.png)
