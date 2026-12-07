@@ -2,6 +2,9 @@
 title: "Documentation"
 ---
 
+## Overall System
+![Overall system block diagram](images/e155_proposal_system.png)
+
 ## Schematics
 
 

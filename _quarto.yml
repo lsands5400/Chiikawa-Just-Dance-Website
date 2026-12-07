@@ -7,8 +7,6 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
       - href: abstract.qmd
         text: Abstract
       - href: documentation.qmd
@@ -17,6 +15,8 @@ website:
         text: Hardware Overview
       - href: results.qmd
         text: Results
+      - href: about.qmd
+        text: About Us
 
 format:
   html:

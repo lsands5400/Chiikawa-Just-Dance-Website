@@ -116,7 +116,7 @@
     "href": "results.html#waveforms",
     "title": "Results",
     "section": "Waveforms",
-    "text": "Waveforms"
+    "text": "Waveforms\n\n\n\n\n\n\nCautionClick for addrMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: addrMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for decodeScoreLCD Waveform\n\n\n\n\n\n\n\n\nFigure 1: decodeScoreLCD testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdOutput Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdOutput testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for spiReceiver Waveform\n\n\n\n\n\n\n\n\nFigure 1: spiReceiver testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results"
   },
   {
     "objectID": "results.html#disucssion",
@@ -173,5 +173,19 @@
     "title": "Abstract",
     "section": "",
     "text": "The goal of this project is to create a Just Dance-inspired game based on the popular Japanese cartoon, Chiikawa. Just Dance is a video game series, popularized by the Nintendo Wii, where players must dance along with characters on screen to popular songs. Players are scored based on the accuracy of their dance moves, but this is typically judged only by the movement of a remote held in the right hand. Chiikawa is a popular Japanese cartoon about animals who hunt monsters and, occasionally, dance and sing. Players can choose between two dances from the show to play.\n\n\n\n\n\n\nChiikawa (left) and Hachiware (right) dancing in the show\n\n\n\n\n\n\n\nKids playing Just Dance\n\n\n\n\n\nTo start, the player will press push buttons to select a song and the start the game. The project will use videos to display dances from the Chiikawa television series for players to dance along to while holding a remote. The remote will send the data to the microcontroller for processing and score calculations. The FPGA will live-update player scores to an external LCD module throughout the game, delivering a final score at the end. For this project, the new hardware includes the IMU and LCD module."
+  },
+  {
+    "objectID": "documentation.html",
+    "href": "documentation.html",
+    "title": "Documentation",
+    "section": "",
+    "text": "Overall system block diagram"
+  },
+  {
+    "objectID": "documentation.html#overall-system",
+    "href": "documentation.html#overall-system",
+    "title": "Documentation",
+    "section": "",
+    "text": "Overall system block diagram"
   }
 ]

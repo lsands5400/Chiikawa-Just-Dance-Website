@@ -8,4 +8,32 @@ title: "Results"
 
 ## Waveforms
 
+::: {.callout-caution collapse="true" title="Click for addrMux Waveform"}
+![Figure 1: addrMux testbench results](images/waveforms/addrMux.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for decodeScoreLCD Waveform"}
+![Figure 1: decodeScoreLCD testbench results](images/waveforms/decodeScoreLCD_tb-waves-1119-1017.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for lcdMux Waveform"}
+![Figure 1: lcdMux testbench results](images/waveforms/lcdMux_tb-waves-1119-1021.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for lcdOutput Waveform"}
+![Figure 1: lcdOutput testbench results](images/waveforms/lcdOutput_tb-waves-1204-1940.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for scoreConverter Waveform"}
+![Figure 1: scoreConverter testbench results](images/waveforms/scoreConverter_tb-waves-1118-2217.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for spiReceiver Waveform"}
+![Figure 1: spiReceiver testbench results](images/waveforms/spiReceiver_tb-waves-1119-1141.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for scoreConverter Waveform"}
+![Figure 1: scoreConverter testbench results](images/waveforms/totalScore_tb-waves-1118-2221.png){width=100%}
+:::
+
 ## Discussion
