@@ -88,7 +88,7 @@
     "href": "documentation.html#schematics",
     "title": "Documentation",
     "section": "Schematics",
-    "text": "Schematics"
+    "text": "Schematics\nBelow are the schematics of the full system and the subsystems.\n\n\n\nFull System Schematic\n\n\nBelow is the isolated I2C connection between the MCU and IMU.\n\n\n\nMCU-IMU Schematic\n\n\nThe FPGA connects to the LCD in 4-bit mode, so DB3-DB0 are unused. \nA few different physical wires send information between the FPGA and the MCU.\n\n\n\nFPGA-MCU Schematic\n\n\nThe SPI connection between the MCU and the FPGA is housed completely on the development board. The motherboard schematic is linked below.\nMotherboard Schematic"
   },
   {
     "objectID": "documentation.html#block",

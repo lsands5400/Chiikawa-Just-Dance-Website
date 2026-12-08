@@ -7,5 +7,24 @@ title: "Documentation"
 
 ## Schematics
 
+Below are the schematics of the full system and the subsystems.
+
+![Full System Schematic](images/schematics/system_schematic.JPG)
+
+Below is the isolated I2C connection between the MCU and IMU. 
+
+![MCU-IMU Schematic](images/schematics/mcu_imu_schematic.JPG)
+
+The FPGA connects to the LCD in 4-bit mode, so DB3-DB0 are unused. 
+![FPGA-LCD Schematic](images/schematics/fpga_lcd.JPG)
+
+A few different physical wires send information between the FPGA and the MCU.
+
+![FPGA-MCU Schematic](images/schematics/fpga_mcu.JPG)
+
+The SPI connection between the MCU and the FPGA is housed completely on the development board. The motherboard schematic is linked below. 
+
+[Motherboard Schematic](https://hmc-e155.github.io/assets/doc/E155%20FA22%20Development%20Board%20Schematic.pdf){width=80%}
+
 
 ## Block Diagrams
