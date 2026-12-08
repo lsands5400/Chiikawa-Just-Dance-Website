@@ -3,10 +3,13 @@ title: "Hardware Overview"
 ---
 
 ## MCU Overview
+The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either "Perfect," "Good," "OK," or "Miss," and sends that category to the FPGA.
 
 ### I2C
+The MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information. 
 
 ### LSM6DSOX 6-axis IMU
+The IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements. 
 
 ## FPGA Overview
 The FPGA handles combo logic and score calculation, ultimately sending all important information to be displayed on the LCD. 
