@@ -36,6 +36,22 @@ title: "Results"
 ![Figure 1: scoreConverter testbench results](images/waveforms/totalScore_tb-waves-1118-2221.png){width=100%}
 :::
 
+::: {.callout-caution collapse="true" title="Click for ram Waveform"}
+![Figure 1: ram testbench results](images/waveforms/ram_tb-waves-1207-2346.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for songFSM Waveform"}
+![Figure 1: songFSM testbench results](images/waveforms/songFSM_tb-waves-1207-2347.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for gameFSM Waveform"}
+![Figure 1: gameFSM testbench results](images/waveforms/gameFSM_tb-waves-1207-2349.png){width=100%}
+:::
+
+::: {.callout-caution collapse="true" title="Click for justDance Waveform"}
+![Figure 1: justDance testbench results](images/waveforms/justDance_tb-waves-1207-2346.png){width=100%}
+:::
+
 ## Discussion
 
 ### Specifications

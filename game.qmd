@@ -1,0 +1,163 @@
+---
+title: "Play the Game!"
+---
+
+- To play the game, select a song using the "Select" push button.
+- Then, scroll to the selected song, press the "Start" push button, and play the video.
+- Holding the controller with your right hand, follow the dance moves in the video.
+- Submit your score in the leaderboard at the bottom of the page!
+
+## Song Selection 0: Morning Song
+
+![](videos/morning_song.mp4)
+
+## Song Selection 1: Pajama Party
+
+![](videos/pajama_party_woman.mp4)
+
+## High Scores Leaderboard
+
+```{=html}
+<div id="leaderboard-app" style="max-width: 600px; margin: 1.5rem 0; font-family: inherit;">
+  <form id="score-form" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem;">
+    <input type="text" id="player-name" placeholder="Player Name" maxlength="20" required
+           style="flex: 1; min-width: 140px; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;" />
+    
+    <select id="song-select" style="padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;">
+      <option value="Pajama Party">Pajama Party</option>
+      <option value="Morning Song">Morning Song</option>
+    </select>
+
+    <input type="number" id="player-score" placeholder="Score" min="0" max="100000" required
+           style="width: 110px; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px;" />
+
+    <button type="submit" id="submit-btn"
+            style="padding: 0.5rem 1rem; background: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer;">
+      Submit Score
+    </button>
+  </form>
+
+  <p id="status-msg" style="font-size: 0.9rem; color: #555; margin-bottom: 0.75rem;"></p>
+
+  <div id="filter-bar" style="display: flex; gap: 0.4rem; margin-bottom: 0.75rem; flex-wrap: wrap;">
+    <button type="button" class="filter-btn" data-song="ALL"
+            style="padding: 0.35rem 0.75rem; border: 1px solid #2563eb; background: #2563eb; color: white; border-radius: 999px; cursor: pointer; font-size: 0.85rem;">
+      All Songs
+    </button>
+    <button type="button" class="filter-btn" data-song="Pajama Party"
+            style="padding: 0.35rem 0.75rem; border: 1px solid #ccc; background: #f8fafc; color: #334155; border-radius: 999px; cursor: pointer; font-size: 0.85rem;">
+      Pajama Party
+    </button>
+    <button type="button" class="filter-btn" data-song="Morning Song"
+            style="padding: 0.35rem 0.75rem; border: 1px solid #ccc; background: #f8fafc; color: #334155; border-radius: 999px; cursor: pointer; font-size: 0.85rem;">
+      Morning Song
+    </button>
+  </div>
+
+  <table style="width: 100%; border-collapse: collapse; text-align: left;">
+    <thead>
+      <tr style="border-bottom: 2px solid #ddd;">
+        <th style="padding: 0.5rem;">Rank</th>
+        <th style="padding: 0.5rem;">Player</th>
+        <th style="padding: 0.5rem;">Song</th>
+        <th style="padding: 0.5rem;">Score</th>
+        <th style="padding: 0.5rem;">Date</th>
+      </tr>
+    </thead>
+    <tbody id="leaderboard-body">
+      <tr><td colspan="5" style="padding: 0.5rem;">Loading scores...</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz-U9QL2LjCfTDoRQ4CW9ruNwzZrmC38NwymO13-khaJIZJIwmCE07C24dIzNnfFtGVSg/exec";
+  let allScores = [];
+  let currentFilter = "ALL";
+
+  function renderTable() {
+    const tbody = document.getElementById("leaderboard-body");
+    const filtered = currentFilter === "ALL"
+      ? allScores
+      : allScores.filter(entry => entry.song === currentFilter);
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="5" style="padding: 0.5rem;">No scores recorded for this selection yet.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = filtered.slice(0, 10).map((entry, idx) => `
+      <tr style="border-bottom: 1px solid #eee;">
+        <td style="padding: 0.5rem;">#${idx + 1}</td>
+        <td style="padding: 0.5rem;">${escapeHTML(entry.name)}</td>
+        <td style="padding: 0.5rem;">${escapeHTML(entry.song)}</td>
+        <td style="padding: 0.5rem; font-weight: bold;">${entry.score}</td>
+        <td style="padding: 0.5rem; color: #666;">${escapeHTML(entry.date)}</td>
+      </tr>
+    `).join("");
+  }
+
+  async function loadLeaderboard() {
+    const tbody = document.getElementById("leaderboard-body");
+    try {
+      const res = await fetch(SCRIPT_URL);
+      allScores = await res.json();
+      renderTable();
+    } catch (err) {
+      tbody.innerHTML = '<tr><td colspan="5" style="padding: 0.5rem; color: red;">Failed to load leaderboard. Check your SCRIPT_URL.</td></tr>';
+    }
+  }
+
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      currentFilter = btn.dataset.song;
+      document.querySelectorAll(".filter-btn").forEach(b => {
+        const active = b.dataset.song === currentFilter;
+        b.style.background = active ? "#2563eb" : "#f8fafc";
+        b.style.color = active ? "white" : "#334155";
+        b.style.borderColor = active ? "#2563eb" : "#ccc";
+      });
+      renderTable();
+    });
+  });
+
+  document.getElementById("score-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById("submit-btn");
+    const status = document.getElementById("status-msg");
+
+    const payload = {
+      name: document.getElementById("player-name").value,
+      song: document.getElementById("song-select").value,
+      score: Number(document.getElementById("player-score").value)
+    };
+
+    btn.disabled = true;
+    status.textContent = "Submitting score...";
+
+    try {
+      await fetch(SCRIPT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+
+      document.getElementById("score-form").reset();
+      status.textContent = "Score submitted!";
+      await loadLeaderboard();
+    } catch (err) {
+      status.textContent = "Error submitting score. Please try again.";
+    } finally {
+      btn.disabled = false;
+    }
+  });
+
+  function escapeHTML(str) {
+    return String(str).replace(/[&<>"']/g, m => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[m]));
+  }
+
+  loadLeaderboard();
+</script>
+```

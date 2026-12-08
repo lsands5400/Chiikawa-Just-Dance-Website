@@ -9,6 +9,8 @@ website:
         text: Home
       - href: abstract.qmd
         text: Abstract
+      - href: game.qmd
+        text: Game
       - href: documentation.qmd
         text: Documentation
       - href: hardware_overview.qmd
