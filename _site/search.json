@@ -46,7 +46,7 @@
     "href": "hardware_overview.html",
     "title": "Hardware Overview",
     "section": "",
-    "text": "MCU\n\n\nFPGA"
+    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
   },
   {
     "objectID": "hardware_overview.html#fpga",
@@ -116,7 +116,7 @@
     "href": "results.html#waveforms",
     "title": "Results",
     "section": "Waveforms",
-    "text": "Waveforms\n\n\n\n\n\n\nCautionClick for addrMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: addrMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for decodeScoreLCD Waveform\n\n\n\n\n\n\n\n\nFigure 1: decodeScoreLCD testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdOutput Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdOutput testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for spiReceiver Waveform\n\n\n\n\n\n\n\n\nFigure 1: spiReceiver testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results"
+    "text": "Waveforms\n\n\n\n\n\n\nCautionClick for addrMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: addrMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for decodeScoreLCD Waveform\n\n\n\n\n\n\n\n\nFigure 1: decodeScoreLCD testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdOutput Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdOutput testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for spiReceiver Waveform\n\n\n\n\n\n\n\n\nFigure 1: spiReceiver testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for ram Waveform\n\n\n\n\n\n\n\n\nFigure 1: ram testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for songFSM Waveform\n\n\n\n\n\n\n\n\nFigure 1: songFSM testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for gameFSM Waveform\n\n\n\n\n\n\n\n\nFigure 1: gameFSM testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for justDance Waveform\n\n\n\n\n\n\n\n\nFigure 1: justDance testbench results"
   },
   {
     "objectID": "results.html#disucssion",
@@ -250,5 +250,12 @@
     "title": "Play the Game!",
     "section": "High Scores Leaderboard",
     "text": "High Scores Leaderboard\n\n  \n    \n    \n    \n      Pajama Party\n      Morning Song\n    \n\n    \n\n    \n      Submit Score\n    \n  \n\n  \n\n  \n    \n      All Songs\n    \n    \n      Pajama Party\n    \n    \n      Morning Song\n    \n  \n\n  \n\n\n\nRank\nPlayer\nSong\nScore\nDate\n\n\n\n\nLoading scores..."
+  },
+  {
+    "objectID": "hardware_overview.html#mcu-overview",
+    "href": "hardware_overview.html#mcu-overview",
+    "title": "Hardware Overview",
+    "section": "",
+    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
   }
 ]
