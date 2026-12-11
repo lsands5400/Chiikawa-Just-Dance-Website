@@ -17,13 +17,10 @@ Once a category is identified, a 9-byte category packet (e.g. “Perfect”) is 
 The MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information. 
 
 ### LSM6DSOX 6-axis IMU
-The IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements. 
+The IMU is the LSM6DSOX 6-axis IMU and is a new hardware. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements. 
 
 ## FPGA Overview
 The FPGA handles combo logic and score calculation, ultimately sending all important information to be displayed on the LCD. 
-
-### Block Diagrams
-![Figure 1: justDance Block Diagram](images/justDance_block.png){width=100%}
 
 ### RAM
 The FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of "Perfect"s performed in a row. So if the previous score input was "Perfect," and the new score is Perfect, the current combo increases by one. 

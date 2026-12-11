@@ -26,5 +26,5 @@ The SPI connection between the MCU and the FPGA is housed completely on the deve
 
 [Motherboard Schematic](https://hmc-e155.github.io/assets/doc/E155%20FA22%20Development%20Board%20Schematic.pdf){width=80%}
 
-
-## Block Diagrams
+### Block Diagrams
+![Figure 1: justDance Block Diagram](images/justDance_block.png){width=100%}
