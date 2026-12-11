@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -171,11 +172,16 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>By the end of the project, a person can play Chiikawa Just Dance by selecting between Morning Song and Pajama Party; scoring “Perfect”, “Good”, “OK”, or “Miss” and potential combinations while the dance video plays; and seeing their final numerical score on a game over screen. Scoring calculations included the MCU interpreting the gestures from the LSM6DSOX 6-axis IMU’s acceleration and gyroscope measurements and categorizing it as “Perfect”, “Good”, “OK”, or “Miss” compared to a baseline data. This category was then sent as a packet to the FPGA for computing the combination and score calculations, which were displayed on a LCD module.</p>
+<p>Comparing live sensor readings of a person’s motion from the controller to baseline data, the MCU-IMU subsystem was able to classify an all-perfect and all-misses round for both the songs. The in-between cases outputted a combination of “Perfect”, “Good”, “OK”, or “Miss” with performance variability based on the speed of the motion and how the controller is held on the right hand throughout the dance.</p>
+<p>For the displaying of expected live categorization sent from the MCU, combination, and scoring calculations, the FPGA-LCD subsystem was able to compute and display all the information. Screens were also able to change between the song select, live action gameplay, and game over screen.</p>
 <section id="images" class="level2">
 <h2 class="anchored" data-anchor-id="images">Images</h2>
+<p><img src="images/image.png" class="img-fluid"></p>
 </section>
 <section id="video" class="level2">
 <h2 class="anchored" data-anchor-id="video">Video</h2>
+<p><video src="videos/video.mov" class="img-fluid" controls=""><a href="videos/video.mov">Video</a></video></p>
 </section>
 <section id="waveforms" class="level2">
 <h2 class="anchored" data-anchor-id="waveforms">Waveforms</h2>
@@ -506,7 +512,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/lsands5400\.github\.io\/Chiikawa-Just-Dance-Website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
