@@ -4,7 +4,7 @@
     "href": "results.html#video",
     "title": "Results",
     "section": "Video",
-    "text": "Video"
+    "text": "Video\nVideo"
   },
   {
     "objectID": "results.html#waveforms",
@@ -138,5 +138,19 @@
     "title": "Play the Game!",
     "section": "High Scores Leaderboard",
     "text": "High Scores Leaderboard\n\n  \n    \n    \n    \n      Pajama Party\n      Morning Song\n    \n\n    \n\n    \n      Submit Score\n    \n  \n\n  \n\n  \n    \n      All Songs\n    \n    \n      Pajama Party\n    \n    \n      Morning Song\n    \n  \n\n  \n\n\n\nRank\nPlayer\nSong\nScore\nDate\n\n\n\n\nLoading scores..."
+  },
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Results",
+    "section": "",
+    "text": "By the end of the project, a person can play Chiikawa Just Dance by selecting between Morning Song and Pajama Party; scoring “Perfect”, “Good”, “OK”, or “Miss” and potential combinations while the dance video plays; and seeing their final numerical score on a game over screen. Scoring calculations included the MCU interpreting the gestures from the LSM6DSOX 6-axis IMU’s acceleration and gyroscope measurements and categorizing it as “Perfect”, “Good”, “OK”, or “Miss” compared to a baseline data. This category was then sent as a packet to the FPGA for computing the combination and score calculations, which were displayed on a LCD module.\nComparing live sensor readings of a person’s motion from the controller to baseline data, the MCU-IMU subsystem was able to classify an all-perfect and all-misses round for both the songs. The in-between cases outputted a combination of “Perfect”, “Good”, “OK”, or “Miss” with performance variability based on the speed of the motion and how the controller is held on the right hand throughout the dance.\nFor the displaying of expected live categorization sent from the MCU, combination, and scoring calculations, the FPGA-LCD subsystem was able to compute and display all the information. Screens were also able to change between the song select, live action gameplay, and game over screen."
+  },
+  {
+    "objectID": "results.html#images",
+    "href": "results.html#images",
+    "title": "Results",
+    "section": "Images",
+    "text": "Images"
   }
 ]

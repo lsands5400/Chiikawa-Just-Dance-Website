@@ -8,8 +8,10 @@ Comparing live sensor readings of a person’s motion from the controller to bas
 For the displaying of expected live categorization sent from the MCU, combination, and scoring calculations, the FPGA-LCD subsystem was able to compute and display all the information. Screens were also able to change between the song select, live action gameplay, and game over screen. 
 
 ## Images
+![](images/image.png)
 
 ## Video
+![](videos/video.mov)
 
 ## Waveforms
 
