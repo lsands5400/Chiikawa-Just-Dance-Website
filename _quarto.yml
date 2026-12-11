@@ -3,6 +3,7 @@ project:
 
 website:
   title: "Chiikawa Just Dance"
+  favicon: favicon.png
   navbar:
     left:
       - href: index.qmd

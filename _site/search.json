@@ -1,110 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Chiikawa Just Dance",
-    "section": "",
-    "text": "Pajama Party"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Us",
-    "section": "",
-    "text": "This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd."
-  },
-  {
-    "objectID": "about.html#link-to-e155-website-httpshmc-e155.github.io",
-    "href": "about.html#link-to-e155-website-httpshmc-e155.github.io",
-    "title": "About",
-    "section": "[Link to E155 Website] https://hmc-e155.github.io/",
-    "text": "[Link to E155 Website] https://hmc-e155.github.io/\nimage: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
-  },
-  {
-    "objectID": "about.html#figure-2-calculation-for-current-draw-from-seven-segment-display",
-    "href": "about.html#figure-2-calculation-for-current-draw-from-seven-segment-display",
-    "title": "About",
-    "section": "",
-    "text": "image: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
-  },
-  {
-    "objectID": "about.html#lindsey-sands",
-    "href": "about.html#lindsey-sands",
-    "title": "About",
-    "section": "",
-    "text": "image: images/headshot.JPG about: template: jolla links: - icon: linkedin text: LinkedIn href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400\n    - icon: linkedin\n      text: LinkedIn\n      href: https://www.linkedin.com/in/lindseyarsands/\n    - icon: github\n      text: Github\n      href: https://github.com/lsands5400"
-  },
-  {
-    "objectID": "results.html",
-    "href": "results.html",
-    "title": "Results",
-    "section": "",
-    "text": "Images\n\n\nVideo"
-  },
-  {
-    "objectID": "hardware_overview.html",
-    "href": "hardware_overview.html",
-    "title": "Hardware Overview",
-    "section": "",
-    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
-  },
-  {
-    "objectID": "hardware_overview.html#fpga",
-    "href": "hardware_overview.html#fpga",
-    "title": "Hardware Overview",
-    "section": "FPGA",
-    "text": "FPGA\n\nRAM\nThe FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of “Perfect”s performed in a row. So if the previous score input was “Perfect,” and the new score is Perfect, the current combo increases by one.\nMore specifically, the FPGA uses single port RAM, SPRAM, as it is simple to use and fast enough for the purpose of the project.\n\n\nLCD Module"
-  },
-  {
-    "objectID": "hardware_overview.html#lcd",
-    "href": "hardware_overview.html#lcd",
-    "title": "Hardware Overview",
-    "section": "LCD",
-    "text": "LCD"
-  },
-  {
-    "objectID": "hardware_overview.html#lcd-module",
-    "href": "hardware_overview.html#lcd-module",
-    "title": "Hardware Overview",
-    "section": "### LCD Module",
-    "text": "### LCD Module"
-  },
-  {
-    "objectID": "hardware_overview.html#bno055-9-axis-imu",
-    "href": "hardware_overview.html#bno055-9-axis-imu",
-    "title": "Hardware Overview",
-    "section": "BNO055 9-axis IMU",
-    "text": "BNO055 9-axis IMU"
-  },
-  {
-    "objectID": "hardware_overview.html#bill-of-materials",
-    "href": "hardware_overview.html#bill-of-materials",
-    "title": "Hardware Overview",
-    "section": "Bill of Materials",
-    "text": "Bill of Materials"
-  },
-  {
-    "objectID": "documentation.html#schematics",
-    "href": "documentation.html#schematics",
-    "title": "Documentation",
-    "section": "Schematics",
-    "text": "Schematics\nBelow are the schematics of the full system and the subsystems.\n\n\n\nFull System Schematic\n\n\nBelow is the isolated I2C connection between the MCU and IMU.\n\n\n\nMCU-IMU Schematic\n\n\nThe FPGA connects to the LCD in 4-bit mode, so DB3-DB0 are unused. \nA few different physical wires send information between the FPGA and the MCU.\n\n\n\nFPGA-MCU Schematic\n\n\nThe SPI connection between the MCU and the FPGA is housed completely on the development board. The motherboard schematic is linked below.\nMotherboard Schematic"
-  },
-  {
-    "objectID": "documentation.html#block",
-    "href": "documentation.html#block",
-    "title": "Documentation",
-    "section": "Block",
-    "text": "Block"
-  },
-  {
-    "objectID": "documentation.html#block-diagrams",
-    "href": "documentation.html#block-diagrams",
-    "title": "Documentation",
-    "section": "Block Diagrams",
-    "text": "Block Diagrams"
-  },
-  {
     "objectID": "results.html#video",
     "href": "results.html#video",
     "title": "Results",
@@ -119,13 +14,6 @@
     "text": "Waveforms\n\n\n\n\n\n\nCautionClick for addrMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: addrMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for decodeScoreLCD Waveform\n\n\n\n\n\n\n\n\nFigure 1: decodeScoreLCD testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdMux Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdMux testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for lcdOutput Waveform\n\n\n\n\n\n\n\n\nFigure 1: lcdOutput testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for spiReceiver Waveform\n\n\n\n\n\n\n\n\nFigure 1: spiReceiver testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for scoreConverter Waveform\n\n\n\n\n\n\n\n\nFigure 1: scoreConverter testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for ram Waveform\n\n\n\n\n\n\n\n\nFigure 1: ram testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for songFSM Waveform\n\n\n\n\n\n\n\n\nFigure 1: songFSM testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for gameFSM Waveform\n\n\n\n\n\n\n\n\nFigure 1: gameFSM testbench results\n\n\n\n\n\n\n\n\n\n\n\nCautionClick for justDance Waveform\n\n\n\n\n\n\n\n\nFigure 1: justDance testbench results"
   },
   {
-    "objectID": "results.html#disucssion",
-    "href": "results.html#disucssion",
-    "title": "Results",
-    "section": "Disucssion",
-    "text": "Disucssion"
-  },
-  {
     "objectID": "results.html#discussion",
     "href": "results.html#discussion",
     "title": "Results",
@@ -133,46 +21,32 @@
     "text": "Discussion\n\nSpecifications\n 3-axis accelerometer and 3-axis gyroscope readings are updated at 100 Hz. \n MCU calculates score of movement compared to the baseline data and sends it to the FPGA \n FPGA correctly produces beat intervals for the BPM of the selected song(s) to generate beat timing. \n FPGA correctly produces exactly the number of prompts needed per song to generate dance sequences. \n MCU correctly identifies whether a gesture movement was correctly or incorrectly made. \n MCU keeps track of movement timing to correctly classify “Perfect”, “Good”, and “Miss” outputs for each move. \n Scores are correctly calculated for different test cases. This can include an all-perfect round, a round with only misses, and the in-between cases. \n Combinations are correctly counted throughout the gameplay. This includes the combo counter incrementing on successful movements and resetting on misses. \n Scores should be displayed in realtime, indicating either “Perfect”, “Good”, or “Miss” on the LCD module. \n When the controller is not moving during an ongoing game, the LCD module should display a score of “Miss”. \n Players should be able to select between at least 2 songs/dances to play. Final scores are displayed on the LCD module. \n To verify that communication protocols are working, simulation waveforms are shown."
   },
   {
-    "objectID": "about.html#collaborato",
-    "href": "about.html#collaborato",
-    "title": "About Us",
-    "section": "Collaborato",
-    "text": "Collaborato"
-  },
-  {
-    "objectID": "about.html#collaborators",
-    "href": "about.html#collaborators",
-    "title": "About Us",
-    "section": "Collaborators",
-    "text": "Collaborators\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn.\n\n\n\nTiffany Nguyen\n\n\nCourse information and resources can be found on the E155 Course Website."
-  },
-  {
-    "objectID": "about.html#acknowledgements",
-    "href": "about.html#acknowledgements",
-    "title": "About Us",
-    "section": "Acknowledgements",
-    "text": "Acknowledgements\nThe team would like to acknowledge the many people who made this project possible. Huge thanks to Prof Brake, Prof Spencer, Xavier Walter, and Jacob Staimpel for their support. Additional thanks go to the course grutors: Drake, Sadhvi, Quinn, Julia. Finally, thank you to all our classmates and friends who provided moral support in addition to technical support."
-  },
-  {
-    "objectID": "about.html#references",
-    "href": "about.html#references",
-    "title": "About Us",
-    "section": "References",
-    "text": "References\nNPN transistor datasheet\nCFAH2002A-TMI-JT datasheet\nBNO55 IMU datasheet\nMemory Usage Guide for iCE40 Devices\nSitronix ST7066U datasheet\nE155 Course Website"
-  },
-  {
-    "objectID": "about.html#the-team",
-    "href": "about.html#the-team",
-    "title": "About Us",
-    "section": "The Team",
-    "text": "The Team\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn or Github.\n\n\n\nTiffany Nguyen\n\n\nTiffany Nguyen is an Engineering undergraduate with an Emphasis in Environmental Analysis at Harvey Mudd College. Her main interest lies in robotics for extreme environments (climate and space), but particularly for the navgiation of challenging terrains. For example, she worked on a robotics mobility project for space exploration during Summer 2026 and will be continuing it. She has stronger interests in mechanical and software within robotics, but enjoy the challenge to learn the interactions between different works in robotics. She also have an interest in human-robot interactions (HRI) and was able to work with Harvey Mudd College’s CACTI Lab research lab from Spring 2025 to Fall 2025, which engages in human-centered design (HCD) by working at the intersection of climate, computer science, and disabilities. By pursuing her interests, she hopes to engage in impactful engineering where robotics can support humans in navigating challenges and exploring possibilities. LinkedIn Github\nCourse information and resources can be found on the E155 Course Website."
-  },
-  {
-    "objectID": "abstract.html",
-    "href": "abstract.html",
-    "title": "Abstract",
+    "objectID": "hardware_overview.html",
+    "href": "hardware_overview.html",
+    "title": "Hardware Overview",
     "section": "",
-    "text": "The goal of this project is to create a Just Dance-inspired game based on the popular Japanese cartoon, Chiikawa. Just Dance is a video game series, popularized by the Nintendo Wii, where players must dance along with characters on screen to popular songs. Players are scored based on the accuracy of their dance moves, but this is typically judged only by the movement of a remote held in the right hand. Chiikawa is a popular Japanese cartoon about animals who hunt monsters and, occasionally, dance and sing. Players can choose between two dances from the show to play.\n\n\n\n\n\n\nChiikawa (left) and Hachiware (right) dancing in the show\n\n\n\n\n\n\n\nKids playing Just Dance\n\n\n\n\n\nTo start, the player will press push buttons to select a song and the start the game. The project will use videos to display dances from the Chiikawa television series for players to dance along to while holding a remote. The remote will send the data to the microcontroller for processing and score calculations. The FPGA will live-update player scores to an external LCD module throughout the game, delivering a final score at the end. For this project, the new hardware includes the IMU and LCD module."
+    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
+  },
+  {
+    "objectID": "hardware_overview.html#mcu-overview",
+    "href": "hardware_overview.html#mcu-overview",
+    "title": "Hardware Overview",
+    "section": "",
+    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
+  },
+  {
+    "objectID": "hardware_overview.html#fpga-overview",
+    "href": "hardware_overview.html#fpga-overview",
+    "title": "Hardware Overview",
+    "section": "FPGA Overview",
+    "text": "FPGA Overview\nThe FPGA handles combo logic and score calculation, ultimately sending all important information to be displayed on the LCD.\n\nBlock Diagrams\n\n\nRAM\nThe FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of “Perfect”s performed in a row. So if the previous score input was “Perfect,” and the new score is Perfect, the current combo increases by one.\nMore specifically, the FPGA uses single port RAM, SPRAM, as it is simple to use and fast enough for the purpose of the project.\n\n\nLCD Module\nThere were a few important considerations for the LCD connection. Firstly, we opted to use 4-bit mode rather than 8-bit to conserve pins. 8-bit mode did not allow enough extra pins for the necessary signals between the MCU and FPGA, as we ran out of FPGA pins trying to use 8-bit mode. The 4-bit parallel interface is still fast enough for the timing of the project, so we switched to free up more pins.\nSecondly, we implemented Open Collector circuits because FPGA outputs 3.3V signals and the LCD requires 5V signals. The Open Collector circuits use transistors and resistors to redirect the 3.3V signal to a 5V signal.\nFinally, due to the nature of score calculations, there is some necessary conversion between numerical and ASCII values. The decodeScoreLCD module handles the necessary conversion logic to take the calculated scores and combos and turn them into ASCII that will display properly on the LCD.\n\n\nButton Debouncing\nThe start and song select buttons require debouncing, as they need to reliably trigger the state transitions. Debouncing ensures that the song selection process works properly."
+  },
+  {
+    "objectID": "hardware_overview.html#bill-of-materials",
+    "href": "hardware_overview.html#bill-of-materials",
+    "title": "Hardware Overview",
+    "section": "Bill of Materials",
+    "text": "Bill of Materials"
   },
   {
     "objectID": "documentation.html",
@@ -189,39 +63,53 @@
     "text": "Overall system block diagram"
   },
   {
-    "objectID": "hardware_overview.html#lsm-imu",
-    "href": "hardware_overview.html#lsm-imu",
-    "title": "Hardware Overview",
-    "section": "LSM IMU",
-    "text": "LSM IMU"
+    "objectID": "documentation.html#schematics",
+    "href": "documentation.html#schematics",
+    "title": "Documentation",
+    "section": "Schematics",
+    "text": "Schematics\nBelow are the schematics of the full system and the subsystems.\n\n\n\nFull System Schematic\n\n\nBelow is the isolated I2C connection between the MCU and IMU.\n\n\n\nMCU-IMU Schematic\n\n\nThe FPGA connects to the LCD in 4-bit mode, so DB3-DB0 are unused. \nA few different physical wires send information between the FPGA and the MCU.\n\n\n\nFPGA-MCU Schematic\n\n\nThe SPI connection between the MCU and the FPGA is housed completely on the development board. The motherboard schematic is linked below.\nMotherboard Schematic"
   },
   {
-    "objectID": "hardware_overview.html#lsmlsm-imu",
-    "href": "hardware_overview.html#lsmlsm-imu",
-    "title": "Hardware Overview",
-    "section": "LSMLSM IMU",
-    "text": "LSMLSM IMU"
+    "objectID": "documentation.html#block-diagrams",
+    "href": "documentation.html#block-diagrams",
+    "title": "Documentation",
+    "section": "Block Diagrams",
+    "text": "Block Diagrams"
   },
   {
-    "objectID": "hardware_overview.html#lsm6dsox-imu",
-    "href": "hardware_overview.html#lsm6dsox-imu",
-    "title": "Hardware Overview",
-    "section": "LSM6DSOX IMU",
-    "text": "LSM6DSOX IMU"
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Us",
+    "section": "",
+    "text": "This site is the home for all information about the Chiikawa Just Dance project for E155 at Harvey Mudd."
   },
   {
-    "objectID": "hardware_overview.html#lsm6dsox-6-axis-imu",
-    "href": "hardware_overview.html#lsm6dsox-6-axis-imu",
-    "title": "Hardware Overview",
-    "section": "LSM6DSOX 6-axis IMU",
-    "text": "LSM6DSOX 6-axis IMU"
+    "objectID": "about.html#the-team",
+    "href": "about.html#the-team",
+    "title": "About Us",
+    "section": "The Team",
+    "text": "The Team\nThe creators are Lindsey Sands (HMC ’27) and Tiffany Nguyen (HMC ’27).\n\n\n\nLindsey Sands\n\n\nHi! My name is Lindsey Sands. I am a senior engineering major at Harvey Mudd College. My humanities concentration is music because I love to play the French horn and take lessons at Pomona. I hope to graduate and find an industry job in either software, firmware, or robotics. You can find more information about me on LinkedIn or Github.\n\n\n\nTiffany Nguyen\n\n\nTiffany Nguyen is an Engineering undergraduate with an Emphasis in Environmental Analysis at Harvey Mudd College. Her main interest lies in robotics for extreme environments (climate and space), but particularly for the navgiation of challenging terrains. For example, she worked on a robotics mobility project for space exploration during Summer 2026 and will be continuing it. She has stronger interests in mechanical and software within robotics, but enjoy the challenge to learn the interactions between different works in robotics. She also have an interest in human-robot interactions (HRI) and was able to work with Harvey Mudd College’s CACTI Lab research lab from Spring 2025 to Fall 2025, which engages in human-centered design (HCD) by working at the intersection of climate, computer science, and disabilities. By pursuing her interests, she hopes to engage in impactful engineering where robotics can support humans in navigating challenges and exploring possibilities. LinkedIn Github\nCourse information and resources can be found on the E155 Course Website."
   },
   {
-    "objectID": "hardware_overview.html#fpga-overview",
-    "href": "hardware_overview.html#fpga-overview",
-    "title": "Hardware Overview",
-    "section": "FPGA Overview",
-    "text": "FPGA Overview\nThe FPGA handles combo logic and score calculation, ultimately sending all important information to be displayed on the LCD.\n\nBlock Diagrams\n\n\nRAM\nThe FPGA uses RAM to store the previous score term sent from the MCU as well as the previous combo score. The FPGA uses RAM to store these values because the combo logic relies heavily on previous information. The combo count increases with the number of “Perfect”s performed in a row. So if the previous score input was “Perfect,” and the new score is Perfect, the current combo increases by one.\nMore specifically, the FPGA uses single port RAM, SPRAM, as it is simple to use and fast enough for the purpose of the project.\n\n\nLCD Module\nThere were a few important considerations for the LCD connection. Firstly, we opted to use 4-bit mode rather than 8-bit to conserve pins. 8-bit mode did not allow enough extra pins for the necessary signals between the MCU and FPGA, as we ran out of FPGA pins trying to use 8-bit mode. The 4-bit parallel interface is still fast enough for the timing of the project, so we switched to free up more pins.\nSecondly, we implemented Open Collector circuits because FPGA outputs 3.3V signals and the LCD requires 5V signals. The Open Collector circuits use transistors and resistors to redirect the 3.3V signal to a 5V signal.\nFinally, due to the nature of score calculations, there is some necessary conversion between numerical and ASCII values. The decodeScoreLCD module handles the necessary conversion logic to take the calculated scores and combos and turn them into ASCII that will display properly on the LCD.\n\n\nButton Debouncing\nThe start and song select buttons require debouncing, as they need to reliably trigger the state transitions. Debouncing ensures that the song selection process works properly."
+    "objectID": "about.html#acknowledgements",
+    "href": "about.html#acknowledgements",
+    "title": "About Us",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nThe team would like to acknowledge the many people who made this project possible. Huge thanks to Prof Brake, Prof Spencer, Xavier Walter, and Jacob Staimpel for their support. Additional thanks go to the course grutors: Drake, Sadhvi, Quinn, Julia. Finally, thank you to all our classmates and friends who provided moral support in addition to technical support."
+  },
+  {
+    "objectID": "about.html#references",
+    "href": "about.html#references",
+    "title": "About Us",
+    "section": "References",
+    "text": "References\nNPN transistor datasheet\nCFAH2002A-TMI-JT datasheet\nBNO55 IMU datasheet\nMemory Usage Guide for iCE40 Devices\nSitronix ST7066U datasheet\nE155 Course Website"
+  },
+  {
+    "objectID": "abstract.html",
+    "href": "abstract.html",
+    "title": "Abstract",
+    "section": "",
+    "text": "The goal of this project is to create a Just Dance-inspired game based on the popular Japanese cartoon, Chiikawa. Just Dance is a video game series, popularized by the Nintendo Wii, where players must dance along with characters on screen to popular songs. Players are scored based on the accuracy of their dance moves, but this is typically judged only by the movement of a remote held in the right hand. Chiikawa is a popular Japanese cartoon about animals who hunt monsters and, occasionally, dance and sing. Players can choose between two dances from the show to play.\n\n\n\n\n\n\nChiikawa (left) and Hachiware (right) dancing in the show\n\n\n\n\n\n\n\nKids playing Just Dance\n\n\n\n\n\nTo start, the player will press push buttons to select a song and the start the game. The project will use videos to display dances from the Chiikawa television series for players to dance along to while holding a remote. The remote will send the data to the microcontroller for processing and score calculations. The FPGA will live-update player scores to an external LCD module throughout the game, delivering a final score at the end. For this project, the new hardware includes the IMU and LCD module."
   },
   {
     "objectID": "game.html",
@@ -250,12 +138,5 @@
     "title": "Play the Game!",
     "section": "High Scores Leaderboard",
     "text": "High Scores Leaderboard\n\n  \n    \n    \n    \n      Pajama Party\n      Morning Song\n    \n\n    \n\n    \n      Submit Score\n    \n  \n\n  \n\n  \n    \n      All Songs\n    \n    \n      Pajama Party\n    \n    \n      Morning Song\n    \n  \n\n  \n\n\n\nRank\nPlayer\nSong\nScore\nDate\n\n\n\n\nLoading scores..."
-  },
-  {
-    "objectID": "hardware_overview.html#mcu-overview",
-    "href": "hardware_overview.html#mcu-overview",
-    "title": "Hardware Overview",
-    "section": "",
-    "text": "The MCU collects the data from the IMU to compare it to a baseline. Using a sophisticated algorithm, the MCU categorizes each player move as either “Perfect,” “Good,” “OK,” or “Miss,” and sends that category to the FPGA.\n\n\nThe MCU communicates with the IMU using I2C. The I2C uses the SCL, SDA, SDO, and CS lines to send information.\n\n\n\nThe IMU is the LSM6DSOX 6-axis IMU. It outputs 6 values: the X, Y, and Z acceleration, and the X, Y, and Z gyroscope measurements."
   }
 ]
